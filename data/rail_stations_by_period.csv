@@ -1,0 +1,314 @@
+station,line,type,in_service_2012_05,in_service_2016_04,lon,lat
+Pazartekke,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.927157,41.018264
+Pendik,M4 Kadıköy - SGH Metro Hattı,Metro,False,False,29.238528,40.888724
+Tünel,F2 Karaköy - Beyoğlu Tünel Füniküler Hattı,Füniküler,True,True,28.974049,41.028421
+Çarşı,T3 Kadıköy - Moda Nostaljik Tramvay Hattı,Tramvay,True,True,29.025473,40.99109
+Aksaray,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,True,True,28.94809,41.012008
+İmam Hatip,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.151519,41.015963
+Başakşehir - Metrokent,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,True,28.801481,41.107588
+Atatürk Mahallesi,M9 Ataköy - Olimpiyat Metro Hattı,Metro,False,False,28.79877,41.052104
+Demirkapı,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.923378,41.037006
+Fatih,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.363855,40.80751
+Çobançeşme,M9 Ataköy - Olimpiyat Metro Hattı,Metro,False,False,28.822657,40.999273
+Fındıkzade,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.939149,41.012355
+Rumeli Hisarüstü,M6 Levent - Boğaziçi Ünv./Hisarüstü Metro Hattı,Metro,False,True,29.045571,41.085351
+Kaynarca,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.256034,40.871303
+İskele,T3 Kadıköy - Moda Nostaljik Tramvay Hattı,Tramvay,True,True,29.023484,40.990876
+Olimpiyat,M9 Ataköy - Olimpiyat Metro Hattı,Metro,False,False,28.767234,41.079466
+İlkyuva,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,False,28.865649,41.011611
+İkitelli Sanayi,M9 Ataköy - Olimpiyat Metro Hattı,Metro,False,False,28.80213,41.07235
+Mevlana,M8 Dudullu - Bostancı Metro Hattı,Metro,False,False,29.153357,40.992156
+Yedikule,Sirkeci - Kazlıçeşme Tramvay Hattı,Tramvay,True,False,28.92688,40.993508
+Etiler,M6 Levent - Boğaziçi Ünv./Hisarüstü Metro Hattı,Metro,False,True,29.037541,41.082344
+Levent,M2 Yenikapı Seyrantepe - Hacıosman Metro Hattı,Metro,True,True,29.013692,41.076772
+Seyrantepe,M2 Yenikapı Seyrantepe - Hacıosman Metro Hattı,Metro,True,True,28.996097,41.101113
+Haznedar,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,False,28.871719,41.004655
+Alibeyköy Merkez,T5 Eminönü - Alibeyköy Cep Otogarı Tramvay Hattı,Tramvay,False,False,28.94606,41.073769
+Havaalanı,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,True,True,28.821128,40.979541
+Sultanbeyli,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.272494,40.966072
+Sarıgazi,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.212088,41.010139
+Akıncılar,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.871035,41.017335
+İkitelli Sanayi,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,True,28.802333,41.072432
+Yeşilyurt,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,28.837275,40.965469
+Seyrantepe,Cendere Vadisi -Seyrantepe Füniküler Hattı,Füniküler,False,False,28.994505,41.103212
+Yeni Havalimanı - 2,M11 Halkalı - İstanbul Havalimanı - Gayrettepe Metro Hattı,Metro,False,False,28.768533,41.256408
+Feshane,T5 Eminönü - Alibeyköy Cep Otogarı Tramvay Hattı,Tramvay,False,False,28.93796,41.045517
+Mühürdar,T3 Kadıköy - Moda Nostaljik Tramvay Hattı,Tramvay,True,True,29.021327,40.985181
+Kozyatağı,M4 Kadıköy - SGH Metro Hattı,Metro,False,True,29.099693,40.975222
+İmes,M8 Dudullu - Bostancı Metro Hattı,Metro,False,False,29.156212,41.000148
+Bosna Çukurçeşme,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.902084,41.061836
+Molla Gürani,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,False,28.847888,41.026045
+Yakacık - Adnan Kahveci,M4 Kadıköy - SGH Metro Hattı,Metro,False,False,29.227198,40.896729
+Eyüpsultan Devlet Hastanesi,T5 Eminönü - Alibeyköy Cep Otogarı Tramvay Hattı,Tramvay,False,False,28.941119,41.05673
+Bostancı,M8 Dudullu - Bostancı Metro Hattı,Metro,False,False,29.097723,40.950964
+Kirazlı,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,True,28.842432,41.032771
+Sultanahmet,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.975587,41.008087
+Tekstilkent - Giyimkent,M7 Yıldız - Mahmutbey Metro Hattı,Metro,False,False,28.866978,41.07149
+İncirli,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,False,28.874947,40.997791
+Huzur,M8 Dudullu - Bostancı Metro Hattı,Metro,False,False,29.159551,41.022634
+Veysel Karani,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.239933,40.968982
+Cumhuriyet Mah.,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.871987,41.084153
+Yunus,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.210535,40.884505
+Modoko - Keyap,M8 Dudullu - Bostancı Metro Hattı,Metro,False,False,29.161855,41.007188
+Darüşşafaka,M2 Yenikapı Seyrantepe - Hacıosman Metro Hattı,Metro,True,True,29.025129,41.12958
+Fındıklı,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.989442,41.031453
+Fetihkapı,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.925338,41.021823
+Merter,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,True,True,28.896181,41.007644
+İDO,T3 Kadıköy - Moda Nostaljik Tramvay Hattı,Tramvay,True,True,29.020771,40.98991
+Nurtepe,M7 Yıldız - Mahmutbey Metro Hattı,Metro,False,False,28.963542,41.079765
+İdealtepe,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.114256,40.937807
+Cevizlibağ,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.911578,41.015954
+Hastane - Adliye,M4 Kadıköy - SGH Metro Hattı,Metro,False,True,29.178772,40.91617
+Kadıköy,M4 Kadıköy - SGH Metro Hattı,Metro,False,True,29.021955,40.990406
+Yayalar - Şeyhli,M4 Kadıköy - SGH Metro Hattı,Metro,False,False,29.275119,40.903741
+Mehmet Akif,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.881681,41.0058
+Fenertepe,M11 Halkalı - İstanbul Havalimanı - Gayrettepe Metro Hattı,Metro,False,False,28.795107,41.13949
+Çarşı,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.097319,41.025943
+Veysel Karani  - Akşemsettin,M7 Yıldız - Mahmutbey Metro Hattı,Metro,False,False,28.928102,41.079686
+Kağıthane,M11 Halkalı - İstanbul Havalimanı - Gayrettepe Metro Hattı,Metro,False,False,28.976364,41.080165
+Akşemsettin,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.907517,41.004213
+Sağmalcılar,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,True,True,28.907239,41.040853
+Alibeyköy Cep Otogarı,T5 Eminönü - Alibeyköy Cep Otogarı Tramvay Hattı,Tramvay,False,False,28.943917,41.086888
+Çemberlitaş,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.97113,41.008435
+Güngören,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.877513,41.015209
+50.Yıl,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.866765,41.087908
+Cibali,T5 Eminönü - Alibeyköy Cep Otogarı Tramvay Hattı,Tramvay,False,False,28.96031,41.024238
+Yeşilköy,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,28.824893,40.962653
+Atalar,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.169454,40.898588
+Habibler,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.843797,41.122458
+Gebze,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.409966,40.784064
+Göztepe Mah.,M7 Yıldız - Mahmutbey Metro Hattı,Metro,False,False,28.848131,41.056837
+Eminönü,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.973214,41.017475
+Cerrahpaşa,Sirkeci - Kazlıçeşme Tramvay Hattı,Tramvay,True,False,28.940524,41.002848
+Çakmak,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.118381,41.021541
+Moda,T3 Kadıköy - Moda Nostaljik Tramvay Hattı,Tramvay,True,True,29.024408,40.984062
+Mithatpaşa,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.899948,41.003296
+Yavuz Selim Camii,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.863656,41.02382
+Mescid-i Selam,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.851263,41.116214
+Yenisahra,M4 Kadıköy - SGH Metro Hattı,Metro,False,True,29.090388,40.984729
+Ünalan,M4 Kadıköy - SGH Metro Hattı,Metro,False,True,29.059885,40.998174
+Vatan,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.92936,41.025693
+Ihlamurkuyu,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.13047,41.019717
+Yenikapı,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,True,28.950827,41.00502
+Küçükbakkalköy,M8 Dudullu - Bostancı Metro Hattı,Metro,False,False,29.111741,40.978918
+Fevzi Çakmak - Hastane,M4 Kadıköy - SGH Metro Hattı,Metro,False,False,29.262404,40.888642
+Halkalı Caddesi,M9 Ataköy - Olimpiyat Metro Hattı,Metro,False,False,28.806727,41.044968
+Çapa,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.932031,41.015882
+İçerenköy,M8 Dudullu - Bostancı Metro Hattı,Metro,False,False,29.126425,40.978985
+Topçular,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.919538,41.041619
+Tuzla,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.32236,40.829952
+Söğütlüçeşme,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.037628,40.990902
+Onurkent,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,False,28.790453,41.113356
+Huzurevi,M4 Kadıköy - SGH Metro Hattı,Metro,False,True,29.147008,40.929943
+Güzelyalı,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.283496,40.856855
+Küçükyalı,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.106822,40.946257
+Gayrettepe,M11 Halkalı - İstanbul Havalimanı - Gayrettepe Metro Hattı,Metro,False,False,29.010907,41.06719
+Bağlarbaşı,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.036414,41.021915
+Sancaktepe,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.229242,40.99142
+Göztepe,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.062559,40.979165
+Mecidiyeköy,M7 Yıldız - Mahmutbey Metro Hattı,Metro,False,False,28.995391,41.06523
+Arnavutköy,M11 Halkalı - İstanbul Havalimanı - Gayrettepe Metro Hattı,Metro,False,False,28.746419,41.179181
+Soğanlık,M4 Kadıköy - SGH Metro Hattı,Metro,False,True,29.192398,40.913288
+Kısıklı,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.062083,41.022183
+Kozyatağı,M8 Dudullu - Bostancı Metro Hattı,Metro,False,False,29.0999,40.977502
+Gülhane,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.978424,41.012163
+Rumeli Hisarüstü,F4 Boğaziçi Üniversitesi / Hisarüstü-Aşiyan Füniküler Hattı,Füniküler,False,False,29.046183,41.084912
+Üsküdar,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,False,True,29.013522,41.0257
+Kazlıçeşme,Sirkeci - Kazlıçeşme Tramvay Hattı,Tramvay,True,False,28.916642,40.99258
+Bağcılar,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.860651,41.033085
+Bahariye,T3 Kadıköy - Moda Nostaljik Tramvay Hattı,Tramvay,True,True,29.028526,40.987869
+Necip Fazıl,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.179206,41.016079
+Eminönü,T5 Eminönü - Alibeyköy Cep Otogarı Tramvay Hattı,Tramvay,False,False,28.97005,41.018251
+Bakırköy,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,28.872332,40.980242
+Ayrılık Çeşmesi,M4 Kadıköy - SGH Metro Hattı,Metro,False,True,29.030316,41.0001
+Karadeniz Mah.,M7 Yıldız - Mahmutbey Metro Hattı,Metro,False,False,28.875066,41.08119
+Aşiyan,F4 Boğaziçi Üniversitesi / Hisarüstü-Aşiyan Füniküler Hattı,Füniküler,False,False,29.053654,41.081386
+Küçükpazar,T5 Eminönü - Alibeyköy Cep Otogarı Tramvay Hattı,Tramvay,False,False,28.963307,41.020908
+Bakırköy,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,True,True,28.875404,40.99661
+Haseki,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.944297,41.010708
+Fener,T5 Eminönü - Alibeyköy Cep Otogarı Tramvay Hattı,Tramvay,False,False,28.954462,41.028625
+Moda İlkokulu,T3 Kadıköy - Moda Nostaljik Tramvay Hattı,Tramvay,True,True,29.026735,40.984091
+Doğu Sanayi,M9 Ataköy - Olimpiyat Metro Hattı,Metro,False,False,28.817983,41.015016
+Karaköy,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.974688,41.022115
+Yenikapı,M2 Yenikapı Seyrantepe - Hacıosman Metro Hattı,Metro,False,True,28.95142,41.005586
+Feneryolu,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.049008,40.978696
+Seyitnizam,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.909346,41.007844
+Suadiye,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.084419,40.960475
+Özgürlük Meydanı,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,False,28.874063,40.981735
+Esenler,M1B Otogar - Kirazlı Metro Hattı,Metro,True,True,28.888426,41.037681
+Hacıosman,M2 Yenikapı Seyrantepe - Hacıosman Metro Hattı,Metro,True,True,29.030436,41.139773
+Sağmalcılar-Pancar Motor,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.90694,41.05728
+Otogar,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,True,True,28.894564,41.040142
+Eyüpsultan Teleferik,T5 Eminönü - Alibeyköy Cep Otogarı Tramvay Hattı,Tramvay,False,False,28.935166,41.050471
+Yenibosna,M9 Ataköy - Olimpiyat Metro Hattı,Metro,False,False,28.838044,40.989264
+Yenimahalle,M7 Yıldız - Mahmutbey Metro Hattı,Metro,False,False,28.892687,41.083855
+Mahmutbey,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,True,28.830539,41.054894
+Maltepe,M4 Kadıköy - SGH Metro Hattı,Metro,False,True,29.13956,40.935819
+Dudullu,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.162354,41.015267
+Kargo Terminali,M11 Halkalı - İstanbul Havalimanı - Gayrettepe Metro Hattı,Metro,False,False,28.712767,41.255433
+Hasdal,M11 Halkalı - İstanbul Havalimanı - Gayrettepe Metro Hattı,Metro,False,False,28.946846,41.1213
+Haliç,M2 Yenikapı Seyrantepe - Hacıosman Metro Hattı,Metro,False,True,28.966422,41.022435
+Topkapı - Ulubatlı,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,True,True,28.930507,41.024023
+İhsaniye,M11 Halkalı - İstanbul Havalimanı - Gayrettepe Metro Hattı,Metro,False,False,28.808929,41.24296
+Florya Akvaryum,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,28.797028,40.967766
+Gülsuyu,M4 Kadıköy - SGH Metro Hattı,Metro,False,True,29.154623,40.923819
+Ataköy,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,28.856224,40.980216
+Toplu Konutlar,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,False,28.767871,41.107395
+Bahariye,M9 Ataköy - Olimpiyat Metro Hattı,Metro,False,False,28.799374,41.058395
+Yenibosna,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,True,True,28.836708,40.989313
+Cankurtaran,Sirkeci - Kazlıçeşme Tramvay Hattı,Tramvay,True,False,28.982703,41.005363
+Parseller,M8 Dudullu - Bostancı Metro Hattı,Metro,False,False,29.152667,41.031243
+Bayrampaşa,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,True,True,28.920243,41.034096
+Vezneciler - İstanbul Ünv.,M2 Yenikapı Seyrantepe - Hacıosman Metro Hattı,Metro,False,True,28.959835,41.012265
+Kazlıçeşme,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,True,28.916878,40.992686
+Samandıra Merkez,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.231462,40.983759
+Terazidere,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,True,True,28.897956,41.03033
+Masko,M9 Ataköy - Olimpiyat Metro Hattı,Metro,False,False,28.803998,41.064064
+Üniversite,T5 Eminönü - Alibeyköy Cep Otogarı Tramvay Hattı,Tramvay,False,False,28.942848,41.069801
+Cevizli,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.156045,40.910015
+Yıldız,M7 Yıldız - Mahmutbey Metro Hattı,Metro,False,False,29.009678,41.05411
+Altınşehir,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.140562,41.016542
+Küçükçekmece,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,28.772942,40.988524
+Meclis,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.198861,41.009665
+Halkalı,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,28.7664,41.017824
+Kirazlı,M1B Otogar - Kirazlı Metro Hattı,Metro,False,True,28.842754,41.033171
+Güneştepe,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.860954,41.028993
+Kilise,T3 Kadıköy - Moda Nostaljik Tramvay Hattı,Tramvay,True,True,29.027596,40.984886
+Sanayi Mah.,M2 Yenikapı Seyrantepe - Hacıosman Metro Hattı,Metro,True,True,29.005166,41.094342
+Üsküdar,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.012816,41.025297
+Levent,M6 Levent - Boğaziçi Ünv./Hisarüstü Metro Hattı,Metro,False,True,29.014527,41.075508
+Altunizade,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.048291,41.021954
+Karaköy,F2 Karaköy - Beyoğlu Tünel Füniküler Hattı,Füniküler,True,True,28.974038,41.022773
+Sanayi Mah.,M2 Yenikapı Seyrantepe - Hacıosman Metro Hattı,Metro,True,True,29.005531,41.094301
+Sultançifliği,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.860606,41.106181
+Küçükyalı,M4 Kadıköy - SGH Metro Hattı,Metro,False,True,29.121854,40.94905
+Emin Ali Paşa,M8 Dudullu - Bostancı Metro Hattı,Metro,False,False,29.093708,40.960547
+Turgut Özal,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,True,28.797409,41.081184
+Bostancı,M4 Kadıköy - SGH Metro Hattı,Metro,False,True,29.10535,40.964578
+Şehitlik,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.928257,41.034181
+29 Ekim - Cumhuriyet,M9 Ataköy - Olimpiyat Metro Hattı,Metro,False,False,28.818625,41.006191
+Yenikapı,Sirkeci - Kazlıçeşme Tramvay Hattı,Tramvay,True,False,28.952357,41.004744
+Taşkışla,TF1 Maçka - Taşkışla Teleferik Hattı,Teleferik,True,True,28.990573,41.043632
+İçmeler,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.300061,40.845651
+Maçka,TF1 Maçka - Taşkışla Teleferik Hattı,Teleferik,True,True,28.99395,41.044737
+Gayrettepe,M2 Yenikapı Seyrantepe - Hacıosman Metro Hattı,Metro,True,True,29.010924,41.068999
+Pendik,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.231672,40.880207
+Kocatepe,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,True,True,28.89552,41.048457
+Maltepe,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.133526,40.920646
+Esenkent,M4 Kadıköy - SGH Metro Hattı,Metro,False,True,29.166349,40.920883
+Tavşantepe,M4 Kadıköy - SGH Metro Hattı,Metro,False,False,29.248837,40.882088
+İTÜ Ayazağa,M2 Yenikapı Seyrantepe - Hacıosman Metro Hattı,Metro,True,True,29.020799,41.108093
+Dünya  Ticaret Merkezi,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,True,True,28.828554,40.986644
+Çekmeköy,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.189208,41.014563
+Kazım Karabekir,M7 Yıldız - Mahmutbey Metro Hattı,Metro,False,False,28.908398,41.085374
+Alibeyköy Metro,T5 Eminönü - Alibeyköy Cep Otogarı Tramvay Hattı,Tramvay,False,False,28.949447,41.078458
+Esenler,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,True,True,28.888451,41.037048
+Rami,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.915525,41.046642
+Emniyet - Fatih,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,True,True,28.9396,41.01761
+Zeytinburnu,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.890296,41.001484
+Bakırköy Sahil,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,False,28.868077,40.973622
+Mimar Sinan,M9 Ataköy - Olimpiyat Metro Hattı,Metro,False,False,28.816514,41.025102
+15 Temmuz,M9 Ataköy - Olimpiyat Metro Hattı,Metro,False,False,28.814134,41.036904
+Ümraniye,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.084781,41.024624
+İstoç,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,True,28.825963,41.064998
+Cebeci,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.857811,41.11192
+Osmangazi,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.380038,40.799228
+Balat,T5 Eminönü - Alibeyköy Cep Otogarı Tramvay Hattı,Tramvay,False,False,28.948037,41.034056
+4. Levent,M2 Yenikapı Seyrantepe - Hacıosman Metro Hattı,Metro,True,True,29.007094,41.086006
+Tophane,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.980867,41.026991
+Kayaşehir Merkez,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,False,28.766509,41.119551
+Pier Loti,TF2 Eyüp - Pier Loti Teleferik Hattı,Teleferik,True,True,28.93298,41.054035
+Halkalı,M11 Halkalı - İstanbul Havalimanı - Gayrettepe Metro Hattı,Metro,False,False,28.768174,41.020251
+Zeytinburnu,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,True,True,28.889656,41.001699
+Soğanlı,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.867084,41.020967
+Menderes,M1B Otogar - Kirazlı Metro Hattı,Metro,False,True,28.878492,41.042757
+Ataköy - Şirinevler,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,True,True,28.846086,40.991348
+Erenköy,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.076473,40.971409
+Vadi İstanbul,Cendere Vadisi -Seyrantepe Füniküler Hattı,Füniküler,False,False,28.9884,41.107572
+Sirkeci,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.975894,41.015179
+Darıca,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.391975,40.791345
+Yamanevler,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.108778,41.024155
+Yenimahalle,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.862977,41.099827
+Göztepe,M4 Kadıköy - SGH Metro Hattı,Metro,False,True,29.070726,40.994046
+Dudullu,M8 Dudullu - Bostancı Metro Hattı,Metro,False,False,29.163287,41.015233
+Merkezefendi,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.909505,41.01039
+Bahçelievler,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,True,True,28.86307,40.995351
+Kabataş,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.99252,41.03426
+Nispetiye,M6 Levent - Boğaziçi Ünv./Hisarüstü Metro Hattı,Metro,False,True,29.024249,41.077311
+Şehir Hastanesi,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,False,28.777879,41.10331
+Çağlayan,M7 Yıldız - Mahmutbey Metro Hattı,Metro,False,False,28.980483,41.070657
+Metris,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.875623,41.080228
+Bostancı,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.095059,40.9538
+Sirkeci,Sirkeci - Kazlıçeşme Tramvay Hattı,Tramvay,True,False,28.97847,41.015058
+Silahtarağa Mahallesi,T5 Eminönü - Alibeyköy Cep Otogarı Tramvay Hattı,Tramvay,False,False,28.942894,41.064777
+Kumkapı,Sirkeci - Kazlıçeşme Tramvay Hattı,Tramvay,True,False,28.96314,41.003337
+Kayışdağı,M8 Dudullu - Bostancı Metro Hattı,Metro,False,False,29.137731,40.98469
+Kağıthane,M7 Yıldız - Mahmutbey Metro Hattı,Metro,False,False,28.973301,41.079564
+Mustafa Kemal,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,28.773927,41.006262
+Ayşe Kadın,M8 Dudullu - Bostancı Metro Hattı,Metro,False,False,29.086718,40.966777
+Sancaktepe Şehir Hastanesi,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.217551,41.000907
+Hasanpaşa,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.254924,40.968675
+Üniversite-Laleli,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.95979,41.009585
+Acıbadem,M4 Kadıköy - SGH Metro Hattı,Metro,False,True,29.044587,41.0023
+Yeni Havalimanı - 1,M11 Halkalı - İstanbul Havalimanı - Gayrettepe Metro Hattı,Metro,False,False,28.742639,41.255936
+Aksaray,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.953864,41.009592
+Siteler,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,True,28.796514,41.088201
+Yenimahalle,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,28.881055,40.981733
+Şişli,M2 Yenikapı Seyrantepe - Hacıosman Metro Hattı,Metro,True,True,28.992674,41.064505
+Uluyol-Bereç,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.91025,41.054136
+Olimpiyat,M11 Halkalı - İstanbul Havalimanı - Gayrettepe Metro Hattı,Metro,False,False,28.769752,41.077995
+Sabiha Gökçen,M4 Kadıköy - SGH Metro Hattı,Metro,False,False,29.311424,40.906545
+Ali Fuat Başgil,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.895482,41.068564
+Davutpaşa - YTÜ,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,True,True,28.900212,41.020651
+Atatürk Oto Sanayi,M2 Yenikapı Seyrantepe - Hacıosman Metro Hattı,Metro,True,True,29.024194,41.118256
+Tersane,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.273364,40.860977
+Osmanbey,M2 Yenikapı Seyrantepe - Hacıosman Metro Hattı,Metro,True,True,28.987415,41.052493
+Çayırova,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.347446,40.810377
+Alibeyköy,M7 Yıldız - Mahmutbey Metro Hattı,Metro,False,False,28.949633,41.079115
+Yusufpaşa,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.947121,41.009997
+Şişhane - Zemin İstanbul,M2 Yenikapı Seyrantepe - Hacıosman Metro Hattı,Metro,True,True,28.972849,41.028291
+Bulgurlu,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.076244,41.016344
+Oruc Reis,M7 Yıldız - Mahmutbey Metro Hattı,Metro,False,False,28.85538,41.062847
+Topkapı,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.919451,41.019228
+Taşoluk,M11 Halkalı - İstanbul Havalimanı - Gayrettepe Metro Hattı,Metro,False,False,28.715977,41.20696
+Başak Konutları,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,True,28.791287,41.097669
+Göktürk,M11 Halkalı - İstanbul Havalimanı - Gayrettepe Metro Hattı,Metro,False,False,28.883667,41.176956
+Ziya Gökalp Mahallesi,M9 Ataköy - Olimpiyat Metro Hattı,Metro,False,False,28.78653,41.074482
+Kartal,M4 Kadıköy - SGH Metro Hattı,Metro,False,True,29.211384,40.906645
+Edirnekapı,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.933975,41.031439
+Karadeniz,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.88224,41.075297
+Eyüp,TF2 Eyüp - Pier Loti Teleferik Hattı,Teleferik,True,True,28.934068,41.050015
+Zeytinburnu,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,28.905444,40.985878
+Başak,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.177353,40.890559
+Çırçır,M7 Yıldız - Mahmutbey Metro Hattı,Metro,False,False,28.936225,41.080228
+Fulya,M7 Yıldız - Mahmutbey Metro Hattı,Metro,False,False,29.007413,41.061994
+Ayrılık Çeşmesi,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,False,True,29.030124,41.000077
+Süreyya Plajı,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.124205,40.92683
+Ayvansaray,T5 Eminönü - Alibeyköy Cep Otogarı Tramvay Hattı,Tramvay,False,False,28.943949,41.039562
+Üçyüzlü,M1B Otogar - Kirazlı Metro Hattı,Metro,False,True,28.870638,41.03672
+Fıstık Ağacı,M5 Üsküdar - Çekmeköy - Sultanbeyli Metro Hattı,Metro,False,False,29.028845,41.028254
+Taksim,F1 Taksim - Kabataş Füniküler Hattı,Füniküler,True,True,28.986995,41.036611
+Yeşilpınar,M7 Yıldız - Mahmutbey Metro Hattı,Metro,False,False,28.918313,41.082304
+Altıyol,T3 Kadıköy - Moda Nostaljik Tramvay Hattı,Tramvay,True,True,29.028938,40.989791
+Mahmutbey,M7 Yıldız - Mahmutbey Metro Hattı,Metro,False,False,28.831501,41.054903
+Taksim,M2 Yenikapı Seyrantepe - Hacıosman Metro Hattı,Metro,True,True,28.985659,41.038157
+Taşköprü,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.887652,41.072656
+Sirkeci,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,True,28.977125,41.013584
+Kartal,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.19119,40.888613
+Kocamustafapaşa,Sirkeci - Kazlıçeşme Tramvay Hattı,Tramvay,True,False,28.933196,40.999912
+Florya,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,28.787473,40.972961
+Ataköy,M9 Ataköy - Olimpiyat Metro Hattı,Metro,False,False,28.856211,40.979914
+Kayaşehir Merkez,M11 Halkalı - İstanbul Havalimanı - Gayrettepe Metro Hattı,Metro,False,False,28.765714,41.117408
+Kurtköy,M4 Kadıköy - SGH Metro Hattı,Metro,False,False,29.296283,40.910134
+Kemerburgaz,M11 Halkalı - İstanbul Havalimanı - Gayrettepe Metro Hattı,Metro,False,False,28.910227,41.15913
+Yeni Mahalle,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,True,28.835942,41.040355
+Hacı Şükrü,T4 Topkapı - Mescid-i Selam Tramvay Hattı,Tramvay,True,True,28.864009,41.092832
+Damga Sk.,T3 Kadıköy - Moda Nostaljik Tramvay Hattı,Tramvay,True,True,29.020752,40.988433
+Beyazıt,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.966698,41.009067
+Yıldıztepe,M3 Bakırköy Sahil - Kayaşehir Merkez Metro Hattı,Metro,False,False,28.857845,41.019391
+Aydıntepe,Halkalı - Gebze (Marmaray) Banliyö Hattı,Banliyö,True,False,29.293166,40.852289
+Yenikapı,M1A Yenikapı - Atatürk Havalimanı Metro Hattı,Metro,False,True,28.950476,41.005589
+Kabataş,F1 Taksim - Kabataş Füniküler Hattı,Füniküler,True,True,28.99203,41.03398
+Bağcılar Meydan,M1B Otogar - Kirazlı Metro Hattı,Metro,False,True,28.856175,41.034515
+Tema Park,M11 Halkalı - İstanbul Havalimanı - Gayrettepe Metro Hattı,Metro,False,False,28.774747,41.056582
+Merter Tekstil Merkezi,T1 Kabataş - Bağcılar Tramvay Hattı,Tramvay,True,True,28.880759,41.011558
